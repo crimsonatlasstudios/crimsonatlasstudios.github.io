@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://crimsonatlasstudios.github.io/sitemap.xml

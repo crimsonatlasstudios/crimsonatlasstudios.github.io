@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dor: Rise of the Kite</title>
+    <meta
+      name="description"
+      content="Fly a paper kite from a rooftop in Lahore to the Moon. 50 levels, five boss fights and seven languages, for Android and iPhone."
+    />
+    <link rel="canonical" href="https://crimsonatlasstudios.github.io/games/dor/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Crimson Atlas Studios" />
+    <meta property="og:title" content="Dor: Rise of the Kite" />
+    <meta
+      property="og:description"
+      content="Fly a paper kite from a rooftop in Lahore to the Moon. 50 levels, five boss fights and seven languages, for Android and iPhone."
+    />
+    <meta property="og:url" content="https://crimsonatlasstudios.github.io/games/dor/" />
+    <meta property="og:image" content="https://crimsonatlasstudios.github.io/games/dor/img/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta name="theme-color" content="#b8122f" />
+    <link rel="icon" href="../../assets/img/mark.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../../assets/img/icon-180.png" />
+    <link rel="preload" href="../../assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../../assets/css/main.css" />
+    <link rel="stylesheet" href="../../assets/css/game.css" />
+    <link rel="stylesheet" href="dor.css" />
+  </head>
+  <body class="game-page dor">
+    <a class="skip-link" href="#main">Skip to the page</a>
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 3 61 32 32 61 3 32Z" fill="#fff" />
+          <g fill="none" stroke="#b8122f" stroke-width="3">
+            <path d="M32 3v58M3 32h58M32 3C17 20 17 44 32 61M32 3c15 17 15 41 0 58" />
+            <path d="M15.5 19.5C25 24.5 39 24.5 48.5 19.5M15.5 44.5C25 39.5 39 39.5 48.5 44.5" />
+          </g>
+        </svg>
+        <span>Crimson Atlas<br />Studios</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../../index.html#games">Games</a>
+        <a href="../../index.html#studio">Studio</a>
+        <a href="../../index.html#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="game-hero">
+        <svg class="skyline" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            fill="#4a2a60"
+            d="M0 160V96h70V60h12V36a12 12 0 0 1 24 0v24h12v36h16a62 62 0 0 1 124 0h22V60h12V36a12 12 0 0 1 24 0v24h12v44h90V74h120v42h96V60h110v50h130V80h96v34h110V66h120v160z"
+          />
+        </svg>
+        <canvas class="kite-canvas" aria-hidden="true"></canvas>
+        <div class="game-hero-text">
+          <h1>
+            DOR
+            <small>Rise of the Kite</small>
+          </h1>
+          <p>
+            Every kite starts on a rooftop. Take yours from Lahore to the Moon, through wires, wind and rival kites.
+          </p>
+          <a class="button" href="#test">Get early access</a>
+        </div>
+        <div class="phone-frame">
+          <img
+            src="img/home.webp"
+            width="560"
+            height="1213"
+            alt="The home screen of Dor, with Sami flying a red and cream kite from a rooftop"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+
+      <section class="game-section">
+        <header>
+          <h2>Lahore to the Moon</h2>
+          <p>Fifty levels in five worlds. Each world ends with a boss, and beating one wins you its kite.</p>
+        </header>
+        <ul class="gallery" tabindex="0" aria-label="Places in the game">
+          <li>
+            <img src="img/place-lahore.webp" width="560" height="1035" alt="Lahore in the game" loading="lazy" />
+            <strong>Lahore</strong>
+            Levels 1 to 10
+          </li>
+          <li>
+            <img src="img/place-tokyo.webp" width="560" height="1035" alt="Tokyo in the game" loading="lazy" />
+            <strong>Tokyo</strong>
+            Levels 11 to 20
+          </li>
+          <li>
+            <img src="img/place-fuji.webp" width="560" height="1035" alt="Mount Fuji in the game" loading="lazy" />
+            <strong>Mount Fuji</strong>
+            Levels 11 to 20
+          </li>
+          <li>
+            <img src="img/place-giza.webp" width="560" height="1035" alt="Giza in the game" loading="lazy" />
+            <strong>Giza</strong>
+            Levels 21 to 30
+          </li>
+          <li>
+            <img src="img/place-capetown.webp" width="560" height="1035" alt="Cape Town in the game" loading="lazy" />
+            <strong>Cape Town</strong>
+            Levels 21 to 30
+          </li>
+          <li>
+            <img src="img/place-paris.webp" width="560" height="1035" alt="Paris in the game" loading="lazy" />
+            <strong>Paris</strong>
+            Levels 31 to 40
+          </li>
+          <li>
+            <img src="img/place-newyork.webp" width="560" height="1035" alt="New York in the game" loading="lazy" />
+            <strong>New York</strong>
+            Levels 31 to 40
+          </li>
+          <li>
+            <img src="img/place-space.webp" width="560" height="1035" alt="Space in the game" loading="lazy" />
+            <strong>Space</strong>
+            Levels 41 to 50
+          </li>
+          <li>
+            <img src="img/place-moon.webp" width="560" height="1035" alt="The Moon in the game" loading="lazy" />
+            <strong>The Moon</strong>
+            Levels 41 to 50
+          </li>
+        </ul>
+      </section>
+
+      <section class="game-section">
+        <header>
+          <h2>Choose who flies</h2>
+          <p>Eleven flyers, each with a talent of their own.</p>
+        </header>
+        <ul class="gallery" tabindex="0" aria-label="Flyers">
+          <li>
+            <img src="img/flyer-leo.webp" width="420" height="603" alt="Leo" loading="lazy" />
+            <strong>Leo</strong>
+            Turns a little faster
+          </li>
+          <li>
+            <img src="img/flyer-aisha.webp" width="420" height="603" alt="Aisha" loading="lazy" />
+            <strong>Aisha</strong>
+            Pulls in coins that are close
+          </li>
+          <li>
+            <img src="img/flyer-veer.webp" width="420" height="603" alt="Veer" loading="lazy" />
+            <strong>Veer</strong>
+            First revive is free
+          </li>
+          <li>
+            <img src="img/flyer-freya.webp" width="420" height="603" alt="Freya" loading="lazy" />
+            <strong>Freya</strong>
+            Strong wind pushes much less
+          </li>
+          <li>
+            <img src="img/flyer-luna.webp" width="420" height="603" alt="Luna" loading="lazy" />
+            <strong>Luna</strong>
+            50% more coins
+          </li>
+        </ul>
+      </section>
+
+      <section class="game-facts">
+        <h2>What's inside</h2>
+        <dl class="facts">
+          <dt>Steering</dt>
+          <dd>Slide, touch or tilt</dd>
+          <dt>Kites</dt>
+          <dd>14, from Pakistan, India, Japan, China and more</dd>
+          <dt>Every day</dt>
+          <dd>A gift, three small tasks and a new flight</dd>
+          <dt>Languages</dt>
+          <dd>English, Spanish, Portuguese, French, Hindi, Urdu and Arabic</dd>
+          <dt>Works on</dt>
+          <dd>Android 8 or newer, iPhone with iOS 16 or newer</dd>
+        </dl>
+      </section>
+
+      <section class="cta" id="test">
+        <h2>Play it first</h2>
+        <p>
+          Dor is in closed testing on Android before release. Send us your Gmail address and phone model, and we'll
+          invite you in.
+        </p>
+        <a
+          class="button"
+          href="mailto:afzaalnazirdev@gmail.com?subject=Early%20access%20to%20Dor&amp;body=My%20Gmail%20address%3A%20%0AMy%20phone%3A%20"
+        >
+          Request early access
+        </a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer-row">
+        <a class="brand" href="../../index.html">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 3 61 32 32 61 3 32Z" fill="#b8122f" />
+            <g fill="none" stroke="#fff" stroke-width="3">
+              <path d="M32 3v58M3 32h58M32 3C17 20 17 44 32 61M32 3c15 17 15 41 0 58" />
+              <path d="M15.5 19.5C25 24.5 39 24.5 48.5 19.5M15.5 44.5C25 39.5 39 39.5 48.5 44.5" />
+            </g>
+          </svg>
+          <span>Crimson Atlas<br />Studios</span>
+        </a>
+        <ul>
+          <li><a href="../../index.html#games">Games</a></li>
+          <li><a href="../../index.html#studio">Studio</a></li>
+          <li><a href="../../support/index.html">Support</a></li>
+          <li><a href="../../privacy/index.html">Privacy policy</a></li>
+        </ul>
+        <ul>
+          <li>Contact</li>
+          <li><a href="mailto:afzaalnazirdev@gmail.com">afzaalnazirdev@gmail.com</a></li>
+        </ul>
+      </div>
+      <small>© 2026 Crimson Atlas Studios</small>
+    </footer>
+    <script src="dor.js" defer></script>
+  </body>
+</html>
